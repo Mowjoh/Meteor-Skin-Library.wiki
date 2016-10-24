@@ -10,7 +10,7 @@ This config is **Extremely important** as it will allow Meteor Skin Library to a
 - Sm4sh Explorer Workspace 
 This is where you select the 'workspace' folder ***inside*** your current installation of Sm4sh Explorer
 
--Css DLC Characters Fixed
+- CSS DLC Characters Fixed
 This is an option allowing Meteor Skin Library to adapt it's folder structure if you modified the DLC characters so you can move them around in the CSS.
 **ONLY** tick the characters if you already have made these modifications.
 
