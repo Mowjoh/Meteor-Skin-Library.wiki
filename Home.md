@@ -1,4 +1,5 @@
 Welcome to the Meteor Skin Library BETA Wiki !
+***If you stumble upon this page, please remember that beta is NOT out yet***
 
 Meteor Skin Library is a tool for Sm4sh modding.
 It works in pair with Sm4shExplorer, and needs a configured Sm4shExplorer to be fully functional.
