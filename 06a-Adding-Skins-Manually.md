@@ -18,3 +18,5 @@ _**Example**_ : You could drop folder/csp.nut or you could drop folder/chr_00/cs
 
 When the files are successfully added in the library, you'll see their name appearing in the box.
 When everything is added, then you've successfully added a skin in Meteor Skin Library !
+
+When you think you've added enough skins, and want to test that on smash, I would suggest reading the next part of the [tutorial](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/07-Applying-the-changes-to-Sm4sh-Explorer)
