@@ -6,3 +6,6 @@ This way, ***the only thing left to do*** is launch Sm4sh explorer, and build. *
 ***Everytime*** you want to push the modifications to the library into Sm4shExplorer, you will have to export.
 
 Then, I think you know what to do, play some Sm4sh !           
+
+
+If you want to know how to make these meteor skins, please follow this [link](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/08-Skin-Packing-for-modders)
