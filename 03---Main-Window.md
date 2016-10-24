@@ -45,3 +45,4 @@ This provides relevant information regarding Meteor Skin Library's usage
 This big box allows the import of meteor skins by drag & drop. 
 The guide will detail this fonction later.
 
+Well, [What now?](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/04-What-to-do-now%3F)
