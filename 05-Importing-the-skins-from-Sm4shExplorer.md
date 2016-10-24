@@ -10,4 +10,4 @@ I would _*suggest*_ you to rename the skins in the library so you can organise t
 
 ***Important, You only have to do this once ! Once it's imported, Meteor Skin Library will contain all your skins and you don't have to import them again***
 
-If everything's okay, please follow the 
+If everything's okay, please follow the [next instructions on how to add skins](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/06---Adding-Skins)
