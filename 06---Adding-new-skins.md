@@ -23,6 +23,6 @@ Although this may sound complicated, it's fairly simple once you get the basics.
 At first, **select** the character you want to add a skin to.   
 Then, use (Menu)Skins -> Add for selected character. This will popup a new entry in the skin list.       
 Select the new skin, and edit it's library name. (Save information button / Enter key will validate the change)        
-Then, select the file tab and move onto this section of the tutorial
+Then, select the file tab and move onto [this section](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/06a-Adding-Skins-Manually) of the tutorial
 
 
