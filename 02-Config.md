@@ -7,14 +7,14 @@ The configurations is presented in this image below :
 
 This config is **Extremely important** as it will allow Meteor Skin Library to adapt to your configuration of Smash 4.
 
-- Sm4sh Explorer Workspace 
+- Sm4sh Explorer Workspace      
 This is where you select the 'workspace' folder ***inside*** your current installation of Sm4sh Explorer
 
-- CSS DLC Characters Fixed
+- CSS DLC Characters Fixed               
 This is an option allowing Meteor Skin Library to adapt it's folder structure if you modified the DLC characters so you can move them around in the CSS.
 **ONLY** tick the characters if you already have made these modifications.
 
-- Unlocalised
+- Unlocalised              
 If you unlocalised your ui_character_db, please tick this box
 
 
