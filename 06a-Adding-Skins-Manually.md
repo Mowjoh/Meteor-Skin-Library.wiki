@@ -10,7 +10,7 @@ The first box, ***models*** allows dropping of these folders
 Samus, as an example, would have the "gun" folder, so if you drop it, it'll go in model/gun/
 
 
--If you drop cXX / lXX folders (with two digits, or two "x") it will automatically go in model/body/cXX  or lXX
+-If you drop cXX / lXX folders (with two digits, or two "x", or 0x, or x0) it will automatically go in model/body/cXX  or lXX
 
 
 The second box, ***CSPS*** allows dropping of a ***folder*** containing csps directly, or in a sub directory.          
