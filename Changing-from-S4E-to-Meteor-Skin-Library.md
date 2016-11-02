@@ -16,6 +16,5 @@ You'll see new slots added if you have any, and 'Default Replaced' if Meteor Ski
 
 I would _*suggest*_ you to rename the skins in the library so you can organise them easier next time !
 
-If you've finished these steps, Please look at the skin section : 
-
+If you've finished these steps, please follow this [link]()
 
