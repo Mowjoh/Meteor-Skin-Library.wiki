@@ -34,4 +34,5 @@ If you unlocalised your ui_character_db, please tick this box
 *Every* change in the config will be confirmed by the green text at the bottom.    
 
 ***When the config is done, simply close the window***           
-The main window will then appear. [Continue this tutorial](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/03---Main-Window)
+The main window will then appear.
+Bravo ! You've setup Meteor Skin Library !
