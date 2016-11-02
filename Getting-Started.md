@@ -37,4 +37,5 @@ If you unlocalised your ui_character_db, please tick this box
 The main window will then appear.
 Bravo ! You've setup Meteor Skin Library !
 
-If you have skins already installed in Sm4sh Explorer, please follow this [link](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Changing-from-S4E-to-Meteor-Skin-Library)
+If you have skins already installed in Sm4sh Explorer, please follow this [link](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Changing-from-S4E-to-Meteor-Skin-Library)      
+Otherwise, please follow this [link]()
