@@ -1,10 +1,9 @@
-    
+### Meteor Downloads
+----------------------------------------------------------
 
-The first one and the easiest is to click a meteor link.
-These are links you can find online, containing a skin in meteor format.        
-When you click on one, it will start downloading & installing in Meteor Skin Library.
+Meteor Downloads are links compatible with Meteor Skin Library. When you click on one, the archive will start downloading and the skin will be installed in your library.
 
-You can click this meteor [link](meteor:http://files.gamebanana.com/skins/frosty_fox_1765a.zip) provided by ShadowCamo7, it's called "Frosty Fox".           
+You can click the meteor link in this page [link](meteor:http://files.gamebanana.com/skins/frosty_fox_1765a.zip) The skin is provided by ShadowCamo7 and called "Frosty Fox".           
   
 http://gamebanana.com/skins/150447
 
