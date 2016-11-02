@@ -10,12 +10,12 @@
 
 ### Sm4sh Explorer
 
-1. Import
-2. Export
+1. [Import](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Importing-the-skins-from-Sm4shExplorer)
+2. [Export]()
 
 ### ui_character_db
 
-1. ui_character_db handling
+1. [ui_character_db handling]()
 
 ### What's in progress / planned?
 
