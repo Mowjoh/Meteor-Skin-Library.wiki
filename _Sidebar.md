@@ -11,7 +11,7 @@
 ### Sm4sh Explorer
 
 1. [Import](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Importing-the-skins-from-S4E)
-2. [Export]()
+2. [Export](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Exporting-the-skins-to-S4E)
 
 ### ui_character_db
 
