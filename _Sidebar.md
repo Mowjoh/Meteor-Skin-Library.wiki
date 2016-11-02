@@ -22,9 +22,9 @@
 
 1. melee.msbt handling
 
-### Packing skins in Meteor format
+### Packing skins
 
-1. Packing skins
+1. [Packing skins in Meteor format](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Packing-skins-in-Meteor-format)
 
 ### What's in progress / planned?
 
