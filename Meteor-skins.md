@@ -1,7 +1,7 @@
 ### Meteor skins
 -----------------------------------------------------------------------------------------------------
 Meteor skins are recognized by their name, ***always starting with meteor_xx***.
-They can be found when a skin pack session is active, in the folder [Application Path]/mmsl_packages, in a folder corresponding to the character you packed skins for.
+They can be found when a skin pack session is active, in the folder [Application Path]/mmsl_packages, in a folder corresponding to the character you packed skins for.         
 More detail can be found here for skin pack sessions.
 
 ### Adding meteor skins
