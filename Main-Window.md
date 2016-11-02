@@ -1,6 +1,13 @@
+### Main Window Presentation
+--------------------------------------------------------------------
+
 The main window of Meteor Skin Library looks like this : 
 
 ![image 2](https://cloud.githubusercontent.com/assets/12461420/19651540/8c3a8092-9a0d-11e6-9f4e-26f0f459af51.png)
+
+The interface is separated by tabs.
+
+## Skin Tab
 
 You will see these components : 
 
@@ -21,12 +28,12 @@ This tab informs the user of the skin's library name, the slot it's in, and it's
 You can edit the name by typing it. To ***confirm*** the changes, you can press enter or press the save information button.             
 The "clean all files" button ***removes all the files*** for this skin
 The "delete skin" button ***deletes all the files*** and ***deletes the skin entry*** from the library.
-The "Package meteor" option will come later in this guide.
+The "Package meteor" option's use is meant for mod creators and is explained [here](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Packing-skins-in-Meteor-format)
 
 - File Manager tab      
 
 The file manager tab is composed of two boxes where you drop the ***folders***. containing files for your skins.
-This will be explained later in the tutorial.
+It's use is explained in the [Manual Skin Installation](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Manual-skin-installation) page.
 
 - Metadata Tab
 
@@ -34,15 +41,24 @@ The metadata tab is a tab where you can put metadata for your skins.
 This will be explained later in the tutorial.
 
 
-Now that we've seen skin tabs, lets see the rest : 
-
-- Console
+## Console
 
 This provides relevant information regarding Meteor Skin Library's usage
 
-- Drop Zone
+## Drop Zone
 
 This big box allows the import of meteor skins by drag & drop. 
 The guide will detail this fonction later.
 
-Well, [What now?](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/04-What-to-do-now%3F)
+
+
+### What now?
+--------------------------------------------------------------
+
+Please look at the Skin section. It will teach you how to add skins in the three possible ways.
+
+1. [Meteor Downloads](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Meteor-Downloads)        
+2. [Meteor Skins](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Meteor-skins)           
+3. [Manual Skin Installation](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Manual-skin-installation)         
+
+When you're done adding skins, please look at this [page](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Exporting-the-skins-to-S4E)
