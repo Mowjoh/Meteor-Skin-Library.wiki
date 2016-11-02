@@ -4,11 +4,13 @@
 
 ### Skins
 
-1. Adding skins with meteor downloads
+1. [Meteor Downloads](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Meteor-Downloads)
 2. [Meteor Skins](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Meteor-skins)
 3. [Manual Skin Installation](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Manual-skin-installation)
 
 ### ui_character_db
+
+1. ui_character_db handling
 
 ### What's in progress / planned?
 
