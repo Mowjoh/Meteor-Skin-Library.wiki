@@ -1,6 +1,7 @@
 ### Installation
 
 1. [Getting Started](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Getting-Started)
+2. [Changing from S4E to Meteor Skin Library](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Changing-from-S4E-to-Meteor-Skin-Library)
 
 ### Skins
 
