@@ -2,7 +2,6 @@
 
 1. [Getting Started](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Getting-Started)
 
-
 ### Skins
 
 1. Adding skins with meteor downloads
