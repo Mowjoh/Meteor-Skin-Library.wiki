@@ -10,3 +10,6 @@
 
 ### ui_character_db
 
+### What's in progress / planned?
+
+[Project Page](https://github.com/Mowjoh/Meteor-Skin-Library/projects/1)
