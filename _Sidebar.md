@@ -6,7 +6,7 @@
 
 1. Adding skins with meteor downloads
 2. [Meteor Skins](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Meteor-skins)
-3. [Manual Skin Installation](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Manual-skin-installation)Adding skins manually
+3. [Manual Skin Installation](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Manual-skin-installation)
 
 ### ui_character_db
 
