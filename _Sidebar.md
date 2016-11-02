@@ -12,7 +12,7 @@
 
 ### Sm4sh Explorer
 
-2. [Export](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Exporting-the-skins-to-S4E)
+* [Pushing the skins to S4E](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Exporting-the-skins-to-S4E)
 
 ### ui_character_db
 
