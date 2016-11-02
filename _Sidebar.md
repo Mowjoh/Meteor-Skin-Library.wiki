@@ -8,6 +8,11 @@
 2. [Meteor Skins](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Meteor-skins)
 3. [Manual Skin Installation](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Manual-skin-installation)
 
+### Sm4sh Explorer
+
+1. Import
+2. Export
+
 ### ui_character_db
 
 1. ui_character_db handling
