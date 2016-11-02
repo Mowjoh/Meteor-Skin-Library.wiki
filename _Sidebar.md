@@ -16,7 +16,7 @@
 
 ### ui_character_db
 
-* [ui_character_db handling]()
+* ui_character_db handling
 
 ### melee.msbt
 
