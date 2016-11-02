@@ -1,6 +1,6 @@
 ### Installation
 
-1. Installing
+1. Getting Started
 2. Config
 3. 
 4. 
