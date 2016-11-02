@@ -1,5 +1,13 @@
-### Meteor drop import
+### Meteor skins
 -----------------------------------------------------------------------------------------------------
-The second one allows you to drop meteor skins in the drop zone. Meteor skins can be found when a skin pack session is active, in the folder [Application Path]/mmsl_packages They are in the folder corresponding to the character.
-Meteor skins folders are easely recognisable by their name that starts with "meteor_xx". If you want to add the meteor skin to a character, select the character first and then drop the meteor skin on to the big green drop zone.
-The skin will then be added to a new slot for that character !
+This method is really useful when you're using the portable version of Meteor Skin Library.
+It's designed to import meteor skins easily.
+
+Meteor skins are recognized by their name, always starting with meteor_xx.
+They can be found when a skin pack session is active, in the folder [Application Path]/mmsl_packages, in a folder corresponding to the character you packed skins for.
+
+### Adding meteor skins
+-----------------------------------------------------------------------------------------------------
+If you want to add the meteor skin to a character, ***select the character first*** and then drop the meteor skin on to the big green drop zone.
+
+The skin will then be added to a new slot for that character and you will see the skin in the list.
