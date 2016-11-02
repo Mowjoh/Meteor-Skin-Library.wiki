@@ -1,8 +1,12 @@
 So there we go, adding manually. So you have downloaded skins you want to import in Meteor Skin Library?
 Well, extract the archive, and let's see what we can drop in these boxes : 
 
-### Drop Zones
--------------------------------------------------------
+#Setting up a new skin slot
+
+Please ***select*** a character, then use the following option : 
+`(Skins)--> Add for selected character`
+
+# Drop Zones
 
 ![image](https://cloud.githubusercontent.com/assets/12461420/19652622/c55fb956-9a11-11e6-8c00-fcd09666a3d3.png)
 
