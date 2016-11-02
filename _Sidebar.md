@@ -16,16 +16,16 @@
 
 ### ui_character_db
 
-1. [ui_character_db handling]()
+* [ui_character_db handling]()
 
 ### melee.msbt
 
-1. melee.msbt handling
+* melee.msbt handling
 
 ### Packing skins
 
-1. [Packing skins in Meteor format](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Packing-skins-in-Meteor-format)
+* [Packing skins in Meteor format](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Packing-skins-in-Meteor-format)
 
 ### What's in progress / planned?
 
-[Project Page](https://github.com/Mowjoh/Meteor-Skin-Library/projects/1)
+* [Project Page](https://github.com/Mowjoh/Meteor-Skin-Library/projects/1)
