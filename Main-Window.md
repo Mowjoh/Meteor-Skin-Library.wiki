@@ -16,11 +16,15 @@ The interface is Separates the actions by tabs
 
 ## Skin Tab
 
-The skin tab shows the skin list. This presents all the skins for the selected character.        
-Below are two buttons : move up and down, they allow you to move skins around.
+The skin tab's purpose is to allow interactions with the skin you've selected.It looks like this : 
+![image](https://cloud.githubusercontent.com/assets/12461420/19916834/31a6617a-a0be-11e6-9758-68983c50b9ba.png)
 
-When a skin is selected, you'll see the skin info in three seperate tabs.
-You can switch tabs by clicking it on top of the middle section :        
+
+The skin tab shows the ***skin list***. This presents all the skins for the ***selected character***.                    
+Below are ***two buttons*** : move up and down, they allow you to ***move skins around***.
+
+When a skin is selected, you'll see the skin info in ***three seperate tabs***.
+You can ***switch tabs by clicking it*** on top of the middle section :        
 
 ![image 3](https://cloud.githubusercontent.com/assets/12461420/19651741/62492d5a-9a0e-11e6-9663-4bbb7d4c3420.png)
 
@@ -49,6 +53,17 @@ it's usage is detailed [here](https://github.com/Mowjoh/Meteor-Skin-Library/wiki
 
 # Character tab
 
+The character tab looks like this :           
+![image](https://cloud.githubusercontent.com/assets/12461420/19916820/0843f1d0-a0be-11e6-81fb-f041e23e6197.png)
+
+It's purpose is to manage character-wide settings and files.        
+
+### melee.msbt zone
+This zone is not currently fully implemented yet
+
+### ui_character_db override
+
+This allows you to set a custom value for the skin count.
 
 # Console
 
