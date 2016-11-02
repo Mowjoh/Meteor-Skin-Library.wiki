@@ -9,14 +9,15 @@ The main window of Meteor Skin Library looks like this :
 - Character list       
 It presents all the editable characters currently supported in Meteor Skin Library. Select a character and you will see it's skins in the next component :  
 
-- Skin List :       
-This presents all the skins in the library. The default library includes the default skins.
-Below are two buttons : move up and down, they allow you to move skins around.
+
 
 
 The interface is Separates the actions by tabs
 
 ## Skin Tab
+
+The skin tab shows the skin list. This presents all the skins for the selected character.        
+Below are two buttons : move up and down, they allow you to move skins around.
 
 When a skin is selected, you'll see the skin info in three seperate tabs.
 You can switch tabs by clicking it on top of the middle section :        
