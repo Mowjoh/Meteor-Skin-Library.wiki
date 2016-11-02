@@ -1,6 +1,7 @@
 So, you have already added skins to Sm4sh Explorer ?    
 
-***Important, You only have to do this once ! Once it's imported, Meteor Skin Library will contain all your skins and you don't have to import them again***
+***Important, You only have to do this once ! Once it's imported, Meteor Skin Library will contain all your skins and you don't have to import them again***        
+This feature means that from now on, you'll let Meteor Skin Library manage the skins, because every time you'll push the changes to S4E, any skins added without Meteor Skin Library ***will be deleted***
     
 Okay, let's proceed. All you have to do to import your current installed skins is this:      
    
