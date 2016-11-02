@@ -18,6 +18,14 @@
 
 1. [ui_character_db handling]()
 
+### melee.msbt
+
+1. melee.msbt handling
+
+### Packing skins in Meteor format
+
+1. Packing skins
+
 ### What's in progress / planned?
 
 [Project Page](https://github.com/Mowjoh/Meteor-Skin-Library/projects/1)
