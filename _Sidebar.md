@@ -1,11 +1,13 @@
 ### Installation
 
-1. Getting Started
-2. Config
-3. 
-4. 
-5. 
-6. 
-7. 
-8. 
-9. 
+1. [Getting Started](https://github.com/Mowjoh/Meteor-Skin-Library/wiki/Getting-Started)
+
+
+### Skins
+
+1. Adding skins with meteor downloads
+2. Adding skins with meteor packs
+3. Adding skins manually
+
+### ui_character_db
+
